@@ -1,0 +1,48 @@
+:root {
+  --accent: #0b5fff;
+  --muted: #666;
+}
+body {
+  font-family: Inter, system-ui, Arial;
+  margin: 0;
+  padding: 0;
+}
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.quote {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.card {
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+form input,
+form textarea,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 16px;
+}

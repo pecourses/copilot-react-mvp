@@ -1,0 +1,18 @@
+{
+  "feedbacks": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "email": "alice@example.com",
+      "rating": 5,
+      "message": "Great product!"
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "email": "bob@example.com",
+      "rating": 3,
+      "message": "It works, but could be improved."
+    }
+  ]
+}
